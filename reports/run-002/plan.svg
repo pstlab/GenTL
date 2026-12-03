@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="369" viewBox="0 0 1080 369">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="13" fill="#172533">
+<text x="15" y="27" font-size="18">Scheduled plan</text>
+<path d="M180.0 42V136" stroke="#d7dee6"/>
+<text x="180.0" y="154" text-anchor="middle">0</text>
+<path d="M266.0 42V136" stroke="#d7dee6"/>
+<text x="266.0" y="154" text-anchor="middle">10</text>
+<path d="M352.0 42V136" stroke="#d7dee6"/>
+<text x="352.0" y="154" text-anchor="middle">20</text>
+<path d="M438.0 42V136" stroke="#d7dee6"/>
+<text x="438.0" y="154" text-anchor="middle">30</text>
+<path d="M524.0 42V136" stroke="#d7dee6"/>
+<text x="524.0" y="154" text-anchor="middle">40</text>
+<path d="M610.0 42V136" stroke="#d7dee6"/>
+<text x="610.0" y="154" text-anchor="middle">50</text>
+<path d="M696.0 42V136" stroke="#d7dee6"/>
+<text x="696.0" y="154" text-anchor="middle">60</text>
+<path d="M782.0 42V136" stroke="#d7dee6"/>
+<text x="782.0" y="154" text-anchor="middle">70</text>
+<path d="M868.0 42V136" stroke="#d7dee6"/>
+<text x="868.0" y="154" text-anchor="middle">80</text>
+<path d="M954.0 42V136" stroke="#d7dee6"/>
+<text x="954.0" y="154" text-anchor="middle">90</text>
+<path d="M1040.0 42V136" stroke="#d7dee6"/>
+<text x="1040.0" y="154" text-anchor="middle">100</text>
+<text x="610" y="176" text-anchor="middle">Time</text>
+<text x="15" y="69">PointingMode.pm</text>
+<rect x="180.0" y="52" width="25.799999999999997" height="25" fill="#0072b2" stroke="white" stroke-width=".6"><title>Earth [0, 3)</title></rect>
+<rect x="205.8" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [3, 4)</title></rect>
+<rect x="214.4" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [4, 7)</title></rect>
+<rect x="240.2" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [7, 8)</title></rect>
+<rect x="248.8" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [8, 11)</title></rect>
+<rect x="274.6" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [11, 12)</title></rect>
+<rect x="283.2" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [12, 15)</title></rect>
+<rect x="309.0" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [15, 16)</title></rect>
+<rect x="317.6" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [16, 19)</title></rect>
+<rect x="343.4" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [19, 20)</title></rect>
+<rect x="352.0" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [20, 23)</title></rect>
+<rect x="377.79999999999995" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [23, 24)</title></rect>
+<rect x="386.4" y="52" width="51.599999999999994" height="25" fill="#0072b2" stroke="white" stroke-width=".6"><title>Earth [24, 30)</title></rect>
+<text x="412.2" y="69" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="2" paint-order="stroke">Earth</text>
+<rect x="438.0" y="52" width="34.4" height="25" fill="#cc79a7" stroke="white" stroke-width=".6"><title>_Maintenance [30, 34)</title></rect>
+<rect x="472.4" y="52" width="25.799999999999997" height="25" fill="#0072b2" stroke="white" stroke-width=".6"><title>Earth [34, 37)</title></rect>
+<rect x="498.2" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [37, 38)</title></rect>
+<rect x="506.8" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [38, 41)</title></rect>
+<rect x="532.5999999999999" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [41, 42)</title></rect>
+<rect x="541.2" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [42, 45)</title></rect>
+<rect x="567.0" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [45, 46)</title></rect>
+<rect x="575.5999999999999" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [46, 49)</title></rect>
+<rect x="601.4" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [49, 50)</title></rect>
+<rect x="610.0" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [50, 53)</title></rect>
+<rect x="635.8" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [53, 54)</title></rect>
+<rect x="644.4" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [54, 57)</title></rect>
+<rect x="670.2" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [57, 58)</title></rect>
+<rect x="678.8" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [58, 61)</title></rect>
+<rect x="704.6" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [61, 62)</title></rect>
+<rect x="713.1999999999999" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [62, 65)</title></rect>
+<rect x="739.0" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [65, 66)</title></rect>
+<rect x="747.6" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [66, 69)</title></rect>
+<rect x="773.4" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [69, 70)</title></rect>
+<rect x="782.0" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [70, 73)</title></rect>
+<rect x="807.8" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [73, 74)</title></rect>
+<rect x="816.4" y="52" width="25.799999999999997" height="25" fill="#009e73" stroke="white" stroke-width=".6"><title>Science [74, 77)</title></rect>
+<rect x="842.1999999999999" y="52" width="8.6" height="25" fill="#e69f00" stroke="white" stroke-width=".6"><title>Slewing [77, 78)</title></rect>
+<rect x="850.8" y="52" width="8.6" height="25" fill="#0072b2" stroke="white" stroke-width=".6"><title>Earth [78, 79)</title></rect>
+<rect x="859.4" y="52" width="34.4" height="25" fill="#d55e00" stroke="white" stroke-width=".6"><title>_Comm [79, 83)</title></rect>
+<rect x="893.8" y="52" width="17.2" height="25" fill="#0072b2" stroke="white" stroke-width=".6"><title>Earth [83, 85)</title></rect>
+<rect x="911.0" y="52" width="34.4" height="25" fill="#d55e00" stroke="white" stroke-width=".6"><title>_Comm [85, 89)</title></rect>
+<rect x="945.4" y="52" width="34.4" height="25" fill="#0072b2" stroke="white" stroke-width=".6"><title>Earth [89, 93)</title></rect>
+<rect x="979.8" y="52" width="60.199999999999996" height="25" fill="#d55e00" stroke="white" stroke-width=".6"><title>_Comm [93, 100)</title></rect>
+<text x="1009.9" y="69" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="2" paint-order="stroke">_Comm</text>
+<text x="15" y="107">Window.channel</text>
+<rect x="180.0" y="90" width="172.0" height="25" fill="#56b4e9" stroke="white" stroke-width=".6"><title>NotVisible [0, 20)</title></rect>
+<text x="266.0" y="107" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="2" paint-order="stroke">NotVisible</text>
+<rect x="352.0" y="90" width="172.0" height="25" fill="#64748b" stroke="white" stroke-width=".6"><title>_Visible [20, 40)</title></rect>
+<text x="438.0" y="107" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="2" paint-order="stroke">_Visible</text>
+<rect x="524.0" y="90" width="172.0" height="25" fill="#56b4e9" stroke="white" stroke-width=".6"><title>NotVisible [40, 60)</title></rect>
+<text x="610.0" y="107" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="2" paint-order="stroke">NotVisible</text>
+<rect x="696.0" y="90" width="344.0" height="25" fill="#64748b" stroke="white" stroke-width=".6"><title>_Visible [60, 100)</title></rect>
+<text x="868.0" y="107" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="2" paint-order="stroke">_Visible</text>
+<rect x="180" y="189" width="15" height="15" fill="#0072b2"/><text x="202" y="201">Earth</text>
+<rect x="180" y="213" width="15" height="15" fill="#e69f00"/><text x="202" y="225">Slewing</text>
+<rect x="180" y="237" width="15" height="15" fill="#009e73"/><text x="202" y="249">Science</text>
+<rect x="180" y="261" width="15" height="15" fill="#cc79a7"/><text x="202" y="273">_Maintenance</text>
+<rect x="180" y="285" width="15" height="15" fill="#d55e00"/><text x="202" y="297">_Comm</text>
+<rect x="180" y="309" width="15" height="15" fill="#56b4e9"/><text x="202" y="321">NotVisible</text>
+<rect x="180" y="333" width="15" height="15" fill="#64748b"/><text x="202" y="345">_Visible</text>
+</g></svg>

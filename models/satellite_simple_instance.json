@@ -1,0 +1,21 @@
+{
+  "horizon": 100,
+  "initial": {"PointingMode.pm": "Earth"},
+  "fixed": {
+    "Window.channel": {
+      "gap_value": "NotVisible",
+      "intervals": [
+        ["_Visible", 20, 20],
+        ["_Visible", 60, 40]
+      ]
+    }
+  },
+  "goals": [
+    {"timeline": "PointingMode.pm", "value": "Science", "minimum": 15, "maximum": 15}
+  ],
+  "report": {
+    "directory": "reports/run-002",
+    "gantt": true,
+    "lineage": true
+  }
+}

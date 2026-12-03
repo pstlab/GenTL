@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>GenTL search lineage</title>
+<style>
+body { font: 16px system-ui, sans-serif; color: #172533; margin: 2rem; }
+label { display: block; margin: 1rem 0; }
+input { width: min(40rem, 80%); }
+#graph { overflow: auto; border: 1px solid #d7dee6; max-height: 65vh; }
+canvas { display: block; }
+</style>
+<h1>Search lineage</h1>
+<label>Generation <input id="generation" type="range" min="0" value="0">
+<output id="current"></output></label>
+<button id="play">Play</button>
+<p id="details" aria-live="polite">Select a candidate for its score and parents.</p>
+<div id="graph"><canvas id="canvas" aria-label="Candidate lineage across generations"></canvas></div>
+<script>
+const data = [{"generation": 0, "scores": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 9, 11, 10, 11, 11, 10, 10, 10, 7, 10, 10, 10, 10], "valid": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "parents": [[], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], []], "operators": ["initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize", "initialize"]}, {"generation": 1, "scores": [7, 9, 11, 4, 8, 10, 11, 10, 9, 9, 11, 10, 12, 10, 10, 11, 10, 11, 10, 10, 10, 10, 10, 10], "valid": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "parents": [[19], [11, 2], [13], [3, 19], [10], [6, 1], [23, 8], [6, 9], [23, 13], [20, 4], [10, 21], [23, 1], [0], [3], [7, 11], [4], [1], [0, 7], [20, 1], [22, 1], [10, 19], [20, 0], [5, 19], [20, 7]], "operators": ["elite", "crossover + mutation", "copy + mutation", "crossover + guided mutation", "copy + guided mutation", "crossover + mutation", "crossover + guided mutation", "crossover + mutation", "crossover + guided mutation", "crossover + guided mutation", "crossover + guided mutation", "crossover + guided mutation", "copy + guided mutation", "copy", "crossover", "copy + guided mutation", "copy + mutation", "crossover + guided mutation", "crossover + mutation", "crossover + guided mutation", "crossover + mutation", "crossover + guided mutation", "crossover", "crossover + mutation"]}, {"generation": 2, "scores": [4, 11, 7, 9, 10, 10, 10, 8, 8, 10, 10, 6, 2, 10, 10, 10, 9, 8, 10, 11, 8, 9, 10, 10], "valid": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "parents": [[3], [0], [3, 5], [23, 1], [14, 0], [5, 20], [7, 4], [4, 0], [22, 3], [3, 9], [16], [0, 3], [13, 3], [1], [23, 4], [21, 11], [13, 0], [8, 20], [5], [9, 1], [7, 9], [4], [8], [18]], "operators": ["elite", "copy + guided mutation", "crossover + mutation", "crossover + guided mutation", "crossover", "crossover + mutation", "crossover + guided mutation", "crossover", "crossover", "crossover + guided mutation", "copy + guided mutation", "crossover + guided mutation", "crossover + mutation", "copy + guided mutation", "crossover + mutation", "crossover + mutation", "crossover + mutation", "crossover + guided mutation", "copy + mutation", "crossover + guided mutation", "crossover + mutation", "copy + guided mutation", "copy + guided mutation", "copy + mutation"]}, {"generation": 3, "scores": [2, 8, 8, 8, 7, 10, 7, 7, 2, 11, 10, 8, 4, 8, 7, 5, 10, 7, 9, 3, 9, 9, 4, 11], "valid": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "parents": [[12], [8, 20], [13, 20], [2, 0], [2, 12], [4, 11], [2, 3], [0, 2], [12, 18], [22, 21], [22, 2], [2, 15], [11, 2], [16], [2], [0], [21, 11], [2], [3, 17], [2, 12], [16, 11], [21, 20], [0, 20], [18, 8]], "operators": ["elite", "crossover + guided mutation", "crossover + guided mutation", "crossover + mutation", "crossover + mutation", "crossover + guided mutation", "crossover + mutation", "crossover + mutation", "crossover", "crossover + mutation", "crossover + mutation", "crossover + mutation", "crossover", "copy + mutation", "copy + mutation", "copy + mutation", "crossover + guided mutation", "crossover", "crossover + mutation", "crossover + mutation", "crossover + mutation", "crossover", "crossover", "crossover + mutation"]}, {"generation": 4, "scores": [2, 5, 2, 8, 3, 5, 10, 5, 7, 2, 2, 10, 10, 6, 5, 2, 6, 9, 7, 4, 10, 3, 5, 4], "valid": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "parents": [[0], [0, 14], [0, 12], [8], [19, 0], [22, 0], [0, 20], [14, 12], [11, 12], [15, 8], [7, 8], [8, 13], [0, 15], [0, 8], [22, 8], [14, 8], [14, 19], [8, 12], [22, 4], [12, 2], [14], [11, 19], [12, 4], [7, 22]], "operators": ["elite", "crossover + guided mutation", "crossover + guided mutation", "copy + guided mutation", "crossover + mutation", "crossover + mutation", "crossover + mutation", "crossover + guided mutation", "crossover + mutation", "crossover + mutation", "crossover", "crossover + guided mutation", "crossover + guided mutation", "crossover + mutation", "crossover + mutation", "crossover", "crossover + guided mutation", "crossover + mutation", "crossover + mutation", "crossover + mutation", "copy + guided mutation", "crossover + mutation", "crossover + mutation", "crossover + mutation"]}, {"generation": 5, "scores": [2, 3, 10, 2, 2, 7, 6, 2, 5, 4, 1, 8, 2, 10, 2, 4, 4, 3, 2, 8, 7, 10, 10, 9], "valid": [false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "parents": [[0], [4], [10], [0, 4], [0], [2], [19], [9, 2], [14, 0], [19, 15], [7, 4], [22, 7], [1, 9], [9], [9, 23], [19, 23], [4, 10], [19, 23], [2, 10], [1, 19], [21, 9], [21, 13], [5], [10, 9]], "operators": ["elite", "crossover", "crossover + guided mutation", "crossover + mutation", "copy", "copy + guided mutation", "crossover + mutation", "crossover + mutation", "crossover + mutation", "crossover + mutation", "crossover", "crossover + guided mutation", "crossover + mutation", "crossover + guided mutation", "crossover + mutation", "crossover + mutation", "crossover + guided mutation", "crossover + guided mutation", "crossover + mutation", "crossover + mutation", "crossover + guided mutation", "crossover + guided mutation", "copy + mutation", "crossover + guided mutation"]}, {"generation": 6, "scores": [1, 9, 2, 10, 1, 11, 1, 0, 10, 6, 11, 2, 2, 9, 4, 6, 3, 2, 1, 2, 7, 2, 7, 7], "valid": [false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false], "parents": [[10], [6, 14], [4, 12], [10, 1], [10, 18], [3, 10], [12, 10], [15, 1], [4], [10, 17], [12], [7, 4], [3], [3, 8], [17, 4], [3, 9], [1, 7], [12, 3], [3, 10], [12], [18], [10, 14], [17, 14], [7, 10]], "operators": ["elite", "crossover + guided mutation", "crossover + mutation", "crossover + guided mutation", "crossover", "crossover + guided mutation", "crossover + mutation", "crossover", "copy + guided mutation", "crossover + mutation", "copy + guided mutation", "crossover + mutation", "copy + mutation", "crossover + guided mutation", "crossover + guided mutation", "crossover + guided mutation", "crossover", "crossover + mutation", "crossover + mutation", "copy + mutation", "copy + guided mutation", "crossover + mutation", "crossover + guided mutation", "crossover + mutation"]}];
+const slider = document.querySelector('#generation');
+const current = document.querySelector('#current');
+const canvas = document.querySelector('#canvas');
+const details = document.querySelector('#details');
+const button = document.querySelector('#play');
+const ctx = canvas.getContext('2d');
+const spacing = 105, row = 28, left = 55, top = 65;
+let timer, start;
+let selected;
+slider.max = data.length - 1;
+function render() {
+  const end = Number(slider.value);
+  start = Math.max(0, end - 7);
+  const x = g => left + (g - start) * spacing;
+  const y = i => top + i * row;
+  canvas.width = Math.max(250, x(end) + left);
+  canvas.height = top + row * data[end].scores.length;
+  current.value = end + ' / ' + slider.max;
+  ctx.font = '13px system-ui';
+  ctx.textAlign = 'center';
+  ctx.strokeStyle = '#b2bdca';
+  for (let g = start + 1; g <= end; g++) {
+    data[g].parents.forEach((parents, i) => parents.forEach(parent => {
+      ctx.beginPath();
+      ctx.moveTo(x(g - 1), y(parent));
+      ctx.lineTo(x(g), y(i));
+      ctx.stroke();
+    }));
+  }
+  for (let g = start; g <= end; g++) {
+    ctx.fillStyle = '#172533';
+    ctx.fillText('Gen ' + g, x(g), 26);
+    data[g].scores.forEach((score, i) => {
+      ctx.fillStyle = data[g].valid[i] ? '#007a5c' : '#405775';
+      ctx.beginPath();
+      ctx.arc(x(g), y(i), selected?.[0] === g && selected?.[1] === i ? 11 : 9, 0, Math.PI * 2);
+      ctx.fill();
+    });
+  }
+}
+slider.oninput = render;
+canvas.onclick = event => {
+  const g = start + Math.round((event.offsetX - left) / spacing);
+  const i = Math.round((event.offsetY - top) / row);
+  const info = data[g];
+  if (!info || g > Number(slider.value) || i < 0 || i >= info.scores.length) return;
+  selected = [g, i];
+  const parents = info.parents[i].map(p => (g - 1) + ':' + p).join(', ');
+  details.textContent = 'Candidate ' + g + ':' + i + ', score ' + info.scores[i]
+      + ', ' + (info.valid[i] ? 'valid' : 'invalid') + ', operation ' + info.operators[i]
+      + (parents ? ', parents ' + parents : '');
+  render();
+};
+button.onclick = () => {
+  if (timer) { clearInterval(timer); timer = null; button.textContent = 'Play'; return; }
+  if (slider.value === slider.max) slider.value = 0;
+  render();
+  button.textContent = 'Pause';
+  timer = setInterval(() => {
+    if (slider.value === slider.max) { button.click(); return; }
+    slider.value = Number(slider.value) + 1;
+    render();
+  }, 450);
+};
+render();
+</script>
+</html>

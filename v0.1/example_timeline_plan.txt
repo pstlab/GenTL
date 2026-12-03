@@ -1,0 +1,24 @@
+VALID PLAN
+Seed: 0; generation: 3; evaluations: 48
+Fitness: 0; active genes: 16/100; counts: {'Earth': 5, 'Slewing': 7, 'Science': 3, '_Comm': 1}
+Best-fitness history: [2, 1, 1, 0]
+  # Value            Start    End  Duration
+  0 Earth                0     57        57
+  1 Slewing             57     58         1
+  2 Earth               58     66         8
+  3 Slewing             66     67         1
+  4 Science             67     70         3
+  5 Slewing             70     71         1
+  6 Science             71     74         3
+  7 Slewing             74     75         1
+  8 Earth               75     77         2
+  9 Slewing             77     78         1
+ 10 Earth               78     79         1
+ 11 Slewing             79     80         1
+ 12 Science             80     83         3
+ 13 Slewing             83     84         1
+ 14 Earth               84     95        11
+ 15 _Comm               95    100         5
+Science #4 -> _Comm #15
+Science #6 -> _Comm #15
+Science #12 -> _Comm #15

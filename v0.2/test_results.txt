@@ -1,0 +1,16 @@
+test_comm_outside_or_partial_overlap (test_evolutionary_timeline_planner.PlannerTests.test_comm_outside_or_partial_overlap) ... ok
+test_empty_window (test_evolutionary_timeline_planner.PlannerTests.test_empty_window) ... ok
+test_exact_end_containment (test_evolutionary_timeline_planner.PlannerTests.test_exact_end_containment) ... ok
+test_invalid_input (test_evolutionary_timeline_planner.PlannerTests.test_invalid_input) ... ok
+test_invalid_transition_duration (test_evolutionary_timeline_planner.PlannerTests.test_invalid_transition_duration) ... ok
+test_multiple_seeds (test_evolutionary_timeline_planner.PlannerTests.test_multiple_seeds) ... ok
+test_only_earlier_communication (test_evolutionary_timeline_planner.PlannerTests.test_only_earlier_communication) ... ok
+test_operators_preserve_local_and_external (test_evolutionary_timeline_planner.PlannerTests.test_operators_preserve_local_and_external) ... ok
+test_shared_communication_and_boundary (test_evolutionary_timeline_planner.PlannerTests.test_shared_communication_and_boundary) ... ok
+test_tampering (test_evolutionary_timeline_planner.PlannerTests.test_tampering) ... ok
+test_window_completion (test_evolutionary_timeline_planner.PlannerTests.test_window_completion) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.989s
+
+OK

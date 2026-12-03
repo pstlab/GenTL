@@ -1,0 +1,65 @@
+{
+  "settings": {
+    "seed": 0,
+    "population_size": 24,
+    "max_generations": 300,
+    "guided_rate": 0.5,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.85,
+    "tournament_size": 3,
+    "elite_count": 1
+  },
+  "domain": "models/satellite_simple_v1.0.ddl",
+  "instance": "models/satellite_simple_instance.json",
+  "domain_sha256": "6c2275d958e873e2fb96e76fc3190eedd3a5d91d1efc648917cc653d50a9032c",
+  "instance_sha256": "3c074578a76c11006be416ea4a778e293fa6d615422bffff3362f84c3a9b20a2",
+  "python": "3.10.12",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "status": "valid",
+  "generation": 12,
+  "evaluations": 312,
+  "elapsed_seconds": 0.07660175199634978,
+  "evaluations_per_second": 4073.0138915734906,
+  "first_valid": {
+    "generation": 12,
+    "evaluations": 312,
+    "elapsed_seconds": 0.07660175199634978
+  },
+  "horizon": 100,
+  "timeline_count": 2,
+  "controllable_timeline_count": 1,
+  "rule_count": 2,
+  "goal_count": 1,
+  "makespan": 100,
+  "token_count": 46,
+  "violations": [],
+  "timelines": [
+    {
+      "timeline": "PointingMode.pm",
+      "fixed": false,
+      "tokens": 42,
+      "start": 0,
+      "end": 100,
+      "makespan": 100,
+      "value_counts": {
+        "Earth": 6,
+        "Slewing": 17,
+        "Science": 15,
+        "_Maintenance": 1,
+        "_Comm": 3
+      }
+    },
+    {
+      "timeline": "Window.channel",
+      "fixed": true,
+      "tokens": 4,
+      "start": 0,
+      "end": 100,
+      "makespan": 100,
+      "value_counts": {
+        "NotVisible": 2,
+        "_Visible": 2
+      }
+    }
+  ]
+}

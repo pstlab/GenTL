@@ -1,0 +1,38 @@
+VALID PLAN
+Seed: 0; generation: 3; evaluations: 96
+Fitness: 0; active genes: 22/100; counts: {'Earth': 8, 'Slewing': 5, 'Science': 3, '_Maintenance': 4, '_Comm': 2}
+Best-fitness history: [1, 1, 1, 0]
+PointingMode.pm (controllable)
+  # Value            Start    End  Duration
+  0 Earth                0      3         3
+  1 Slewing              3      4         1
+  2 Science              4      7         3
+  3 Slewing              7      8         1
+  4 Science              8     11         3
+  5 Slewing             11     12         1
+  6 Science             12     15         3
+  7 Slewing             15     16         1
+  8 Earth               16     57        41
+  9 _Maintenance        57     58         1
+ 10 Earth               58     79        21
+ 11 Slewing             79     80         1
+ 12 Earth               80     83         3
+ 13 _Comm               83     87         4
+ 14 Earth               87     89         2
+ 15 _Maintenance        89     90         1
+ 16 Earth               90     91         1
+ 17 _Comm               91     92         1
+ 18 Earth               92     97         5
+ 19 _Maintenance        97     98         1
+ 20 Earth               98     99         1
+ 21 _Maintenance        99    100         1
+Science #2 -> _Comm #13
+Science #4 -> _Comm #13
+Science #6 -> _Comm #13
+Window.channel (immutable external input)
+  0 NotVisible           0     20        20
+  1 _Visible            20     45        25
+  2 NotVisible          45     70        25
+  3 _Visible            70    100        30
+_Comm #13 -> _Visible #3
+_Comm #17 -> _Visible #3
